@@ -1,6 +1,10 @@
 ---
 name: template-skill
-description: [GANTI] Deskripsi lengkap tentang apa yang dilakukan skill ini. Sertakan teknologi yang dipakai dan contoh trigger (kata kunci user). Contoh: "Generate images using SDXL API. Use when user asks to 'generate image', 'make a picture', or 'draw this'."
+description: >
+  Deskripsi lengkap tentang apa yang dilakukan skill ini.
+  Sertakan teknologi yang dipakai dan contoh trigger (kata kunci user).
+  Contoh: Generate images using SDXL API.
+  Use when user asks to 'generate image', 'make a picture', or 'draw this'.
 ---
 
 # Template Skill
