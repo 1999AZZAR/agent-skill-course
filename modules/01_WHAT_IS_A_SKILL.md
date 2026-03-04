@@ -1,7 +1,7 @@
 # Modul 1: Apa Itu Skill?
 
 ## Definisi
-Skill adalah paket modular dan self-contained yang memperluas kemampuan AI agent (seperti OpenClaw) dengan memberikan pengetahuan khusus, workflow, dan tools. Skill mengubah agent dari general-purpose menjadi spesialis di domain tertentu.
+Skill adalah paket modular dan self-contained yang memperluas kemampuan AI agent (seperti Cursor, Claude Code, Windsurf, atau OpenClaw) dengan memberikan pengetahuan khusus, workflow, dan tools. Skill mengubah agent dari general-purpose menjadi spesialis di domain tertentu.
 
 ## Analogi
 Bayangkan kamu baru hire karyawan baru yang sangat pintar tapi belum tahu SOP kantormu. Skill adalah **buku panduan** yang kamu kasih ke dia di hari pertama. Tanpa skill, dia bisa kerja tapi lambat dan banyak tanya. Dengan skill, dia langsung produktif.
