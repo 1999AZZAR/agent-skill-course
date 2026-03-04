@@ -1,6 +1,6 @@
-# OpenClaw Skill Development Course
+# Agent Skill Development Course
 
-Panduan lengkap untuk membuat, mendesain, dan menerbitkan **OpenClaw Skills** berkualitas tinggi. Cocok untuk developer, educator, maupun AI agent yang ingin memperluas kemampuan OpenClaw.
+Panduan lengkap untuk membuat, mendesain, dan menerbitkan **Agent Skills** berkualitas tinggi. Cocok untuk developer, educator, maupun AI agent yang ingin memperluas kemampuan platform agentic AI.
 
 ## Siapa yang Butuh Ini?
 - Developer yang ingin membuat custom skill untuk workflow mereka.
