@@ -32,5 +32,8 @@ Panduan lengkap untuk membuat, mendesain, dan menerbitkan **Agent Skills** berku
 - [Contoh: Skill Menengah (API Wrapper)](examples/api-wrapper/)
 - [Contoh: Skill Kompleks (Multi-Provider Search)](examples/multi-provider/)
 
+## Sumber
+- [Daftar Sumber & Referensi Lengkap](SOURCES.md)
+
 ---
 **Sumber**: Berdasarkan dokumentasi resmi [OpenClaw](https://docs.openclaw.ai), spesifikasi [Skill Creator](https://github.com/openclaw/openclaw), dan pengalaman produksi dari 20+ skill aktif.
